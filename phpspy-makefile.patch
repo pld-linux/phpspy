@@ -1,0 +1,8 @@
+--- phpspy-0.7.0/Makefile.orig
++++ phpspy-0.7.0/Makefile
+@@ -64,4 +64,4 @@
+ 	cd vendor/termbox2 && $(MAKE) clean
+ 	rm -f phpspy
+
+-.PHONY: all test install clean phpspy
++.PHONY: all test install clean

@@ -1,0 +1,8 @@
+--- phpspy-0.7.0/stackcollapse-phpspy.pl.orig
++++ phpspy-0.7.0/stackcollapse-phpspy.pl
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env perl
++#!/usr/bin/perl
+ #
+ # stackcolllapse-phpspy.pl  collapse phpspy samples into single lines.
+ #
